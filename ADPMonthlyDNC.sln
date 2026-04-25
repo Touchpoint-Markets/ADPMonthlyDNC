@@ -1,0 +1,17 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{159641D6-6404-4A2A-AE62-294DE0FE8301}") = "ADPMonthlyDNC", "ADPMonthlyDNC\ADPMonthlyDNC.dtproj", "{8151EBEF-327A-4780-8FC6-256191F85B9C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8151EBEF-327A-4780-8FC6-256191F85B9C}.Development|Default.ActiveCfg = Development
+		{8151EBEF-327A-4780-8FC6-256191F85B9C}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
