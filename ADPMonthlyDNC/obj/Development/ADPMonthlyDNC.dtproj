@@ -26,7 +26,7 @@
           <SSIS:Property SSIS:Name="CreatorComputerName">CINPSQL20</SSIS:Property>
           <SSIS:Property SSIS:Name="Description">
           </SSIS:Property>
-          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAGLZG6gZ+ckK1sHdrTIwFpwAAAAACAAAAAAADZgAAwAAAABAAAADy0NNUFBy9dYQRuFgKj9tmAAAAAASAAACgAAAAEAAAAOeWqB7ZMcP8f9wFezB5cg6IAAAA9Nzts/oqUN6/kh103O+6M+eTh1041xcRrgLxu884XtiQ+8An112WGioPbO+VJbt9HxzAnrOOl4fFtS3FkA4v/qQ/of8j0Qv3zzf1haS/QNqXbZ21sgRXxpMiOnfjC/hM7Lqqy9QhqFmsQxfvv7cAngFUWmqn3bDC9Wjycyb+ni47Jvd4V1ucShQAAAA62CLTt6AP/SF15deyCs1KBiLjdA==</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAGLZG6gZ+ckK1sHdrTIwFpwAAAAACAAAAAAADZgAAwAAAABAAAAClr4JJYV+EIw6a7r2tmT24AAAAAASAAACgAAAAEAAAAMBv51MN2GT8pYhfMtb6u8OIAAAAeyug9Ml4DfJ+Gm3g9LDtuKC15s0gmHL3g5oVBD3xl+X3DfTPjQCQr04MxJzX5pelOBkRfi4WgBnyhJmYS8ifh5btOT3Nik9dY+lxy3z/4tjMFvHOnsNFlLmN4Bd4pFV7H4xrJQU2txuGPNOSNjaDQ6/ip8M9gBhiHeNY2G8G/mMfoxUCSor9vBQAAAD7JorRrBJBgbJIDYz05o4iiH5U3A==</SSIS:Property>
           <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
         </SSIS:Properties>
         <SSIS:Packages>
@@ -42,10 +42,10 @@
                 <SSIS:Property SSIS:Name="Name">Package</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">139</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">161</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{2449C32C-A556-4EA8-95D2-037DD7211345}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{8622EEF7-42F7-4E44-82AC-600300AC00AE}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">6</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
