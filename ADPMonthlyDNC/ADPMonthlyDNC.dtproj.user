@@ -4,6 +4,8 @@
     <Configuration>
       <Name>Development</Name>
       <Options>
+        <ServerName>CINPSQL20\PROCESSING</ServerName>
+        <PathOnServer>/SSISDB/ADP/ADPMonthlyDNC</PathOnServer>
         <UserIDs />
         <UserPasswords />
         <OfflineMode>false</OfflineMode>
